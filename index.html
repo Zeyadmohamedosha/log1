@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Team AI | Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <main class="card" role="main">
+        <header class="logo" aria-label="Team AI">
+            <div class="logo-row">
+                <img src="/img sign in/Team AI Logo.png" width="180px" alt="">
+            </div>
+        </header>
+        <section class="heading">
+            <h1>Welcome <span>Back</span></h1>
+            <p>Login to your account to continue</p>
+        </section>
+        <form id="loginForm" novalidate>
+            <div class="field">
+                <label class="label" for="identity">Email or Username</label>
+                <div class="input-wrap" id="identityWrap">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input id="identity" name="identity" type="email" placeholder="Enter your email"
+                        autocomplete="username" required />
+                </div>
+            </div>
+            <div class="field">
+                <div class="label-row">
+                    <label class="label" for="password">Password</label>
+                    <a href="#" class="link" id="forgot">Forgot Password?</a>
+                </div>
+                <div class="input-wrap" id="passwordWrap">
+                    <i class="fa-solid fa-key"></i>
+                    <input id="password" name="password" type="password" placeholder="Enter your password" required />
+                    <button type="button" class="toggle-pass" id="togglePass" aria-label="Show password">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" />
+                            <circle cx="12" cy="12" r="3" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <label class="remember">
+                <input type="checkbox" id="remember" name="remember" />
+                <span>Remember me</span>
+            </label>
+            <button type="submit" class="btn btn-primary" id="submitBtn">
+                <span class="btn-label">Login</span>
+            </button>
+            <div class="divider">or continue with</div>
+            <button type="button" class="btn btn-google" id="googleBtn">
+                <img src="/img sign in/google.png" width="35px" alt="google">
+                <span>Continue with Google</span>
+            </button>
+            <p class="signup">
+                Don't have an account? <a href="./sign up/signup.html" id="signup">Sign up</a>
+            </p>
+        </form>
+    </main>
+</body>
+<script>
+    function togglePassword() {
+    let pass = document.getElementById("password");
+    if (pass.type === "password") {
+        pass.type = "text";
+    } else {
+        pass.type = "password";
+    }
+}
+document.getElementById("togglePass").onclick = togglePassword;
+</script>
+</html>

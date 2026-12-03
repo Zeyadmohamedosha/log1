@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team AI | Sign Up</title>
+  <link rel="stylesheet" href="signup.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+  <main class="wrapper">
+    <section class="left">
+      <div class="logo">
+        <img src="Team AI Logo.png" width="200px" alt="">
+      </div>
+      <h1>Welcome Back!<br>Sign In To <span class="gradient-text">Continue</span></h1>
+      <p class="sub">Access your account and unlock the power of advanced AI tools.</p>
+      <img class="hero" src="background.png" alt="Secure lock illustration">
+    </section>
+    <section class="card">
+      <div class="imge">
+        <img src=" AI Logo.png" class="logo_login" width="200px" alt="">
+      </div>
+      <h2>Sign <span class="accent">Up</span></h2>
+      <p class="card-sub">Welcome back! Please enter your details.</p>
+      <form id="signupForm" novalidate>
+        <div class="field">
+          <label for="username">Username</label>
+          <div class="input-wrap">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" id="username" placeholder="Enter your username" autocomplete="username">
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email Address</label>
+          <div class="input-wrap">
+            <i class="fa-regular fa-envelope"></i>
+            <input type="email" id="email" placeholder="Enter your email" autocomplete="email">
+          </div>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <i class="fa-solid fa-key"></i>
+            <input type="password" id="password" placeholder="Enter your password" autocomplete="new-password">
+            <button type="button" class="toggle-pass" id="togglePass" aria-label="Show password">
+              <svg viewBox="0 0 24 24">
+                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="options">
+          <input type="checkbox" id="remember" checked>
+          <label for="remember">Remember me</label>
+        </div>
+        <button type="submit" class="btn-primary">Sign Up</button>
+      </form>
+      <div class="divider">OR</div>
+      <button type="button" class="btn-google">
+        <img src="google.png" width="30" alt="">
+        Continue with Google
+      </button>
+      <p class="signin-link">Already have an account? <a href="../index.html">Sign In</a></p>
+    </section>
+  </main>
+  <script>
+   function togglePassword() {
+    let pass = document.getElementById("password");
+    if (pass.type === "password") {
+        pass.type = "text";
+    } else {
+        pass.type = "password";
+    }
+}
+document.getElementById("togglePass").onclick = togglePassword;
+  </script>
+</body>
+
+</html>
